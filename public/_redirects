@@ -1,9 +1,9 @@
 # Xprinter 송장 프린터 설치 완료 화면 - 택배사 바로가기 리다이렉트 규칙 (Cloudflare Workers Assets)
 # 수정 방법: 아래 URL만 변경 후 Commit 하면 약 10초 뒤 전 세계에 자동 반영됩니다.
 
-/cj      https://www.cjlogistics.com/ko/main    302
-/hanjin  https://www.hanjin.com/kor/Main.do     302
-/lotte   https://alps.lotteglogis.com/          302
-/logen   https://www.ilogen.com/web             302
-/post    https://parcel.epost.go.kr/            302
-/guide   https://xpix.co.kr/                    302
+/cj      https://loisparcelp.cjlogistics.com/       302
+/hanjin  https://focus.hanjin.com/login             302
+/lotte   https://partner.alps.llogis.com/           302
+/logen   https://logis.ilogen.com/                  302
+/post    https://biz.epost.go.kr/ui/index.jsp       302
+/guide   https://xpix.co.kr/                        302
